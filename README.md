@@ -30,7 +30,7 @@ Bash
 npm install
 npm run dev
 🤖 AI Contribution & Transparency
-This project was developed by a Digital Advisor (Conseiller Numérique) with the assistance of AI (Gemini/LLM). This collaboration allowed for rapid prototyping and the implementation of robust features while focusing on the specific needs of public service administration.
+This project was developed with the assistance of AI (Gemini/LLM). This collaboration allowed for rapid prototyping and the implementation of robust features while focusing on the specific needs of public service administration.
 
 🔒 Privacy & GDPR
 Designed with privacy in mind, this tool does not store any personal identification data (PII). It only tracks ticket numbers and service categories.
