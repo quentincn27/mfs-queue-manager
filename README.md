@@ -1,4 +1,3 @@
-Markdown
 # 🇫🇷 MFS Queue Manager (Maison France Services)
 
 An open-source web application designed to streamline visitor flow in public service centers (Maison France Services) during walk-in hours.
